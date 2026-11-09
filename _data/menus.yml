@@ -22,8 +22,14 @@ footer:
   - name: "Accueil"
     url: "/"
     weight: 1
-  - name: "Contact"
-    url: "/contact/"
+  - name: "BC4DS"
+    url: "https://bc4ds.laudevsat.fr"
+    weight: 2
+  - name: "Liste déclarations RGESN"
+    url: "https://www.liste-rgesn.laudevsat.fr"
+    weight: 2
+  - name: "Outil audit RGESN"
+    url: "https://www.outil.laudevsat.fr/index.php"
     weight: 2
   - name: "Mentions légales"
     url: "/legal/"
