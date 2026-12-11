@@ -20,8 +20,9 @@ J’interviens depuis plusieurs années dans des **actions de sensibilisation, d
 
 Entre 2021 et 2025, j’ai travaillé chez **[Greenspector](https://greenspector.com/fr/accueil)**, afin de me consacrer à plein temps aux enjeux du Numérique Responsable, et plus particulièrement à l’**écoconception appliquée aux services web mais aussi aux applications mobiles**. Cette expérience m’a permis de renforcer une approche à la fois **opérationnelle, mesurable et ancrée dans les pratiques terrain**.
 
-Depuis, j’exerce en tant qu’**indépendant**, avec l’objectif d’approfondir certains sujets et d’intervenir comme **expert des référentiels et tiers de confiance** auprès des organisations.
+Depuis, j’exerce en tant qu’**indépendant**, avec l’objectif d’approfondir certains sujets et d’intervenir comme **expert des référentiels et tiers de confiance** auprès des organisations. En particulier, j'aide diverses structures pour la mise en place d'un programme dédié à l'écoconception. 
 
+## Contributions
 Je contribue activement à l’**élaboration et à l’évolution des cadres de référence** du Numérique Responsable. J’ai notamment participé à la création du **GR491**, référentiel européen d’écoconception des services numériques. Dans ce cadre, j’ai contribué à la relecture du **[Référentiel Général d’Écoconception de Services Numériques (RGESN)](https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/)** de la DINUM, et je fais aujourd’hui partie du **Consortium RGESN**, un groupement d’experts travaillant à son évolution en lien avec l’ARCEP.
 
 J’ai également contribué à la **[version 5 des 115 bonnes pratiques d’écoconception web](https://rweb.greenit.fr/fr)** du collectif **GreenIT**.
@@ -32,9 +33,10 @@ Par ailleurs, j’ai été **lead author** du chapitre *Sustainability* du **Web
 
 
 ## Interventions autour du Numérique Responsable
-* Co-animation de l'[atelier "Ecoconception : rien à déclarer! Ou comment faire votre déclaration d'écoconception"](https://journee-ecoconception-numerique.fr/2026/ecoconception-rien-a-declarer) avec [Emilie Nguyen Ven Yen](https://emue-design.fr/)
-* Animation de l'[atelier "Les missions du référent écoconception"](https://www.helloasso.com/associations/les-designers-ethiques/evenements/communaute-eco-conception-atelier-referent-ecoconception) pour les [Designers Ethiques](https://designersethiques.org/fr).
-* [Digital Ethics Forum 2025](https://www.digitalethicsforum.com/) (sur le sujet de la souveraineté numérique européenne)
+* Conférence ["Les audits d'écoconception ne servent à rien (la plupart du temps)"](https://adm.greenio.tech/UPLOADS/CONFERENCES/23/SESSIONS/ses-565.pdf) lors de [GreenIO Paris](https://greenio.tech/conference/23/paris-2026-december) -- décembre 2026.
+* Co-animation de l'[atelier "Ecoconception : rien à déclarer! Ou comment faire votre déclaration d'écoconception"](https://journee-ecoconception-numerique.fr/2026/ecoconception-rien-a-declarer) avec [Emilie Nguyen Ven Yen](https://emue-design.fr/) lors de la [Journée de l'Écoconception des Designers Éthiques](https://journee-ecoconception-numerique.fr/) -- mars 2026.
+* Animation de l'[atelier "Les missions du référent écoconception"](https://www.helloasso.com/associations/les-designers-ethiques/evenements/communaute-eco-conception-atelier-referent-ecoconception) pour les [Designers Ethiques](https://designersethiques.org/fr) -- janvier 2026.
+* [Digital Ethics Forum 2025](https://www.digitalethicsforum.com/) (sur le sujet de la souveraineté numérique européenne) -- automne 2025.
 * ARCEP : [Forum des parties prenantes](https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/forum-parties-prenantes-rgesn-210525.html)  
 * IMT Alès : sensibilisation au Numérique Responsable et à l'écoconception de service numérique
 * IMT Albi : module d'une vingtaine d'heures autour du Numérique Responsable (impact environnemental + écoconception + accessibilité + cybersécurité)
